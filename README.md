@@ -30,6 +30,25 @@ over MCP, a desktop app, and an update check that stays off until you turn it on
 Reverie was made by copying Fellowship and removing the people. plugin-seed is
 that work done once, so it never has to be done again.
 
+## What it looks like
+
+The seed as cloned, before any domain code: the sample screen and Settings. The
+images follow your GitHub theme.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/notes-dark.png" />
+    <img src="docs/screenshots/notes-light.png" alt="The sample Notes screen: a field to add a note, two counts and the list of kept notes" width="820" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/settings-dark.png" />
+    <img src="docs/screenshots/settings-light.png" alt="The Settings screen: plugin settings, updates, the desktop app, the files and logs" width="820" />
+  </picture>
+</p>
+
 ## What a plugin gets
 
 | | |
