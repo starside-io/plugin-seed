@@ -1,4 +1,15 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="plugin-seed" width="120" />
+</p>
+
 # plugin-seed
+
+[![GitHub](https://img.shields.io/badge/GitHub-starside--io%2Fplugin--seed-181717?logo=github)](https://github.com/starside-io/plugin-seed)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+[![Node](https://img.shields.io/badge/node-22%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![SQLite](https://img.shields.io/badge/powered%20by-SQLite-003B57?logo=sqlite)](https://sqlite.org)
+[![MCP](https://img.shields.io/badge/works%20with-MCP-000000)](https://modelcontextprotocol.io)
+[![Tauri](https://img.shields.io/badge/desktop-Tauri-24C8DB?logo=tauri&logoColor=white)](https://tauri.app)
 
 **The starting point for every local-first plugin in the family.**
 
@@ -33,6 +44,19 @@ that work done once, so it never has to be done again.
 | **Review** | What the owner says is stored at once. What a model concludes waits for a yes. |
 | **Logs you can ship later** | A local structured log, with an optional remote sink that is off until configured. |
 | **Releases** | One version across every manifest, a release script for the desktop app, and an npm package. |
+
+## Built with it
+
+Two plugins share this shape. They are the examples to read when the seed
+leaves a question open.
+
+| | |
+| --- | --- |
+| [**Fellowship**](https://github.com/starside-io/fellowship) | The people in your life, on your own machine: who they are, what they like, the moments you shared, and how close you are. |
+| [**Reverie**](https://github.com/starside-io/reverie) | A memory library for one person and the assistants that work for them: what you want remembered, kept in one file you own. |
+
+Both came first and the seed was extracted from them, so each still carries its
+own copy of this plumbing. A plugin started today gets it from here.
 
 ## Layout
 
