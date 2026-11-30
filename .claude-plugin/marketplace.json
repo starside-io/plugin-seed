@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seedling",
+  "description": "Seedling: a local-first plugin with one SQLite file, a local host and an MCP server.",
+  "owner": {
+    "name": "Burlet Médéric"
+  },
+  "plugins": [
+    {
+      "name": "seedling",
+      "description": "List, add and clear sample notes kept in one SQLite file on your machine.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "seedling",
+  "version": "0.0.1",
+  "private": true,
+  "description": "The command line: serve, mcp and the maintenance commands over the mini-host and the module.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "seedling": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "default": "./dist/main.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@seedling/core": "workspace:*",
+    "@seedling/kit": "workspace:*",
+    "@seedling/mini-host": "workspace:*"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.1.1"
+  },
+  "files": [
+    "dist"
+  ]
+}

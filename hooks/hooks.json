@@ -1,0 +1,17 @@
+{
+  "description": "Builds a fresh plugin install in the background and hands the session start to the plugin's own hook (which, once the owner turned the update check on, offers a newer plugin release once per session). Silent otherwise.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/plugin-bootstrap.mjs\" hook session-start 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

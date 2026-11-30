@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "seedling": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/plugin-bootstrap.mjs", "mcp"],
+      "env": {
+        "SEEDLING_DB_PATH": "${SEEDLING_DB_PATH:-}"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "outDir": "dist",
+    "types": ["node"],
+    "paths": {
+      "@seedling/kit": ["../../packages/kit/src/index.ts"],
+      "@seedling/core": ["../../packages/core/src/index.ts"],
+      "@seedling/mini-host": ["../../packages/mini-host/src/index.ts"]
+    }
+  },
+  "include": ["src", "tests", "vitest.config.ts"]
+}

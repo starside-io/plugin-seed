@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Seedling">
+  <title>Seedling</title>
+  <style>.mark { color: #3b74c4; } @media (prefers-color-scheme: dark) { .mark { color: #8fb4ee; } }</style>
+  <g class="mark" fill="currentColor"><rect x="18" y="54" width="28" height="4" rx="2"/><rect x="30" y="26" width="4" height="30" rx="2"/><path d="M32 38C20 38 12 30 12 18C24 18 32 26 32 38Z"/><path d="M32 28C32 18 39 10 52 10C52 22 44 28 32 28Z"/></g>
+</svg>

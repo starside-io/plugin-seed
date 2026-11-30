@@ -1,0 +1,18 @@
+{
+  "name": "seedling",
+  "description": "A local-first plugin seed. One SQLite file on your machine, a local host on 127.0.0.1, an MCP server with three sample tools, a UI and a desktop app. No network unless you turn on the update check.",
+  "version": "0.0.1",
+  "author": {
+    "name": "Burlet Médéric"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "local-first",
+    "sqlite",
+    "personal",
+    "mcp",
+    "template"
+  ],
+  "homepage": "https://starside.io",
+  "repository": "https://github.com/starside-io/plugin-seed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sample",
+  "namespacedId": "seedling.sample",
+  "name": "Seedling",
+  "version": "0.0.1",
+  "description": "The sample module: a list of notes, with one tool of each kind.",
+  "schemaVersion": 1,
+  "permissions": { "network": "none", "files": "none", "connectors": [] },
+  "ports": {
+    "required": ["storage", "review", "bus", "audit", "settings", "refs"],
+    "optional": ["models", "connectors", "privacy"]
+  },
+  "silo": { "tables": ["note"], "search": [] },
+  "tools": {
+    "read": ["sample.list"],
+    "write": ["sample.add"],
+    "needsOk": ["sample.clear"]
+  },
+  "events": { "emits": ["sample.note.added"], "listens": [] },
+  "config": "./config.schema.json"
+}
